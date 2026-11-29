@@ -22,7 +22,7 @@ demo, so I can judge the work.
       bank data. WebP, 640 and 1200 px wide, 16:9, under 120 KB, with
       width and height set and alt text that says what the screen shows.
 - [x] The page's meta description and `llms.txt` name Fingerprint.
-- [ ] Checked on the live page at desktop and 320 px, console clean.
+- [x] Checked on the live page at desktop and 320 px, console clean.
 
 ## Notes
 
