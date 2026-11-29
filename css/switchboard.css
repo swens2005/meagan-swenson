@@ -87,6 +87,7 @@
   --l-nv: #a98bff;
   --l-cb: #39e66b;
   --l-tr: #f0a43a;
+  --l-fp: #2fd3c5;
   --l-cv: #6cc4ff;
   --display: "Bricolage Grotesque", "Arial Black", sans-serif;
   --body: "Figtree", system-ui, sans-serif;
@@ -98,6 +99,7 @@
 [data-lamp="nv"] { --lamp: var(--l-nv); }
 [data-lamp="cb"] { --lamp: var(--l-cb); }
 [data-lamp="tr"] { --lamp: var(--l-tr); }
+[data-lamp="fp"] { --lamp: var(--l-fp); }
 [data-lamp="cv"] { --lamp: var(--l-cv); }
 
 *,
